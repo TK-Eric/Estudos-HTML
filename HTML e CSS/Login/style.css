@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+:root {
+    --cor_principal: #376483;
+    --cor_destaque: #2FD6CB;
+    --cor_branca: #FFFFFF;
+    --cor_cinza: #F5F5F5;
+    --altura_cabecalho: 96px;
+}
+
+header {
+    background-color: rgb(47, 95, 106);
+    height: 96px;
+    color: aliceblue;
+    align-items: center;
+    display: flex;
+}
+
+.Container_Header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(47, 95, 106);
+    width: 90%;
+    max-width: 1440px;
+    margin: 0 auto 0 auto;
+    /*da pra deixar so 0 auto que ele enytende*/
+
+}
+
+header nav {
+    background-color: rgb(47, 95, 106);
+    width: 100%;
+    max-width: 470px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+header a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    /* !important bota como maxima prioridade */
+
+}
+
+/* LOGIN */
+
+.main_login {
+    width: 100vw;
+    height: calc(100vh - 96px);
+    background-image: url(../img/img\ banner.svg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box_login {
+    background-color: bisque;
+    width: 90%;
+    max-width: 1160px;
+}
+
+.box_login span {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.form_linha {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 90%;
+    max-width: 700;
+}
+
+.box_login label {
+    font-size: 18px;
+    font-weight: 700;
+}
